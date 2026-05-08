@@ -1,0 +1,17 @@
+{
+  "name": "node-matrix-demo",
+  "version": "1.0.0",
+  "description": "Node.js Matrix Testing Demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "github-actions",
+    "matrix-testing",
+    "nodejs"
+  ],
+  "author": "Aradhya Bhardwaj",
+  "license": "MIT"
+}
